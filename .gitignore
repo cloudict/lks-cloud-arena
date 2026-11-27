@@ -1,0 +1,4 @@
+database/
+venv/
+*.db
+*.lock
